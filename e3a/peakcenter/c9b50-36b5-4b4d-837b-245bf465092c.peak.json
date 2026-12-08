@@ -1,0 +1,42 @@
+{
+    "Ax": {
+        "center_dac": null,
+        "center_signal": null,
+        "high_dac": null,
+        "high_resolving_power": null,
+        "high_signal": null,
+        "low_dac": null,
+        "low_resolving_power": null,
+        "low_signal": null,
+        "points": "QhfO97lRz8lCF9QguUrDHUIX2Um5RDbVQhfecrlGeqVCF+OcuUfUuUIX6MW5R6nEQhft7rlZPKdCF/MXuUyqEEIX+EC5XEZEQhf9arlYXoNCGAKTuUEfa0IYB7y5VudxQhgM5blR9nlCGBIOuUHcvUIYFzi5PohhQhgcYblHDQFCGCGKuUucNEIYJrO5XOJvQhgr3LlgYQpCGDEGuVKjcEIYNi+5UjwnQhg7WLlVTDxCGECBuUAM6EIYRaq5S3OfQhhK1LlVVjpCGE/9uUNxRg==",
+        "resolution": null
+    },
+    "H4": {
+        "center_dac": 38.01473420841683,
+        "center_signal": 0.0030074477084443153,
+        "high_dac": 38.04553981963928,
+        "high_resolving_power": 1837.2123857912763,
+        "high_signal": 0.0005784610993882515,
+        "low_dac": 37.983928597194385,
+        "low_resolving_power": 1690.4934341001278,
+        "low_signal": 0.0005921327263710982,
+        "points": "QhfO97iC+BFCF9QguKGo5UIX2Um4jOS+QhfecriVegpCF+OcuJJl50IX6MU4S4GLQhft7jnSTdlCF/MXOpkqFUIX+EA7DwUHQhf9ajswxsxCGAKTOzwwzUIYB7w7QW12QhgM5TtDu6lCGBIOO0UWvkIYFzg7RHGMQhgcYTtBERNCGCGKOy0d8UIYJrM7AoXPQhgr3DqCStNCGDEGOaxluUIYNi84VxoQQhg7WLfgFVxCGECBuGlWHUIYRaq4m3B/QhhK1LjdYvdCGE/9uK6F9Q==",
+        "resolution": 531.9820340456101
+    },
+    "L4": {
+        "center_dac": null,
+        "center_signal": null,
+        "high_dac": null,
+        "high_resolving_power": null,
+        "high_signal": null,
+        "low_dac": null,
+        "low_resolving_power": null,
+        "low_signal": null,
+        "points": "QhfO9zKJcF9CF9QgAAAAAEIX2UkyiXBfQhfecgAAAABCF+OcMwlwX0IX6MUyiXBfQhft7jOJcF9CF/MXNN9Wm0IX+EA13TDZQhf9ajYngPRCGAKTNkNrx0IYB7w2R7dKQhgM5TZX0nZCGBIONl5DukIYFzg2ZtrAQhgcYTY756JCGCGKNhuxTEIYJrM1nMQtQhgr3DUanmtCGDEGNJIHZUIYNi80X1abQhg7WDQJcF9CGECBM4lwX0IYRaozTiiPQhhK1DKJcF9CGE/9MwlwXw==",
+        "resolution": null
+    },
+    "fmt": ">ff",
+    "interpolation": "cubic",
+    "reference_detector": "H4",
+    "reference_isotope": "Ar40"
+}
