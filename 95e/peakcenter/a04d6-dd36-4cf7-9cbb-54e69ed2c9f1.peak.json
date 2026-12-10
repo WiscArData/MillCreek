@@ -1,0 +1,42 @@
+{
+    "Ax": {
+        "center_dac": null,
+        "center_signal": null,
+        "high_dac": null,
+        "high_resolving_power": null,
+        "high_signal": null,
+        "low_dac": null,
+        "low_resolving_power": null,
+        "low_signal": null,
+        "points": "QhfRCLlL1M9CF9YxuU/xcEIX21u5RlOoQhfghLlK969CF+WtuUlTz0IX6ta5QdMiQhfv/7lH1GRCF/UpuTqaPUIX+lK5Q8gwQhf/e7k9G+lCGASkuT8XWEIYCc65Es4SQhgO97kmryVCGBQguS+2hUIYGUm5IUh4QhgecrkwILdCGCOcuTfTO0IYKMW5SuTFQhgt7rlQTm9CGDMXuVL8QUIYOEC5U6vdQhg9ark5EhtCGEKTuUzXJkIYR7y5RGtWQhhM5blX5bxCGFIOuVT6Mg==",
+        "resolution": null
+    },
+    "H4": {
+        "center_dac": 38.01700675350703,
+        "center_signal": 0.015769722070207815,
+        "high_dac": 38.04831737474952,
+        "high_resolving_power": 1837.3831174992251,
+        "high_signal": 0.0030595192688677633,
+        "low_dac": 37.98569613226455,
+        "low_resolving_power": 1770.1166545281135,
+        "low_signal": 0.0030629942545274606,
+        "points": "QhfRCLiRTo9CF9YxuIyjU0IX21u4jQaJQhfghLilJrxCF+WtuI28WEIX6tY5hWW4Qhfv/zsRQWpCF/UpO8jVq0IX+lI8NTrxQhf/ezxoiVVCGASkPHksD0IYCc48fpsTQhgO9zyAZdBCGBQgPIDt9UIYGUk8gRblQhgecjyAMjhCGCOcPG1CWEIYKMU8OSJZQhgt7jvJSpRCGDMXOwdk0UIYOEA6KpkyQhg9ajktqNNCGEKTN5gO4UIYR7y4E4bdQhhM5biT3gFCGFIOuKj27Q==",
+        "resolution": 520.9754866259867
+    },
+    "L4": {
+        "center_dac": 38.018269278557135,
+        "center_signal": 8.110876905433829e-05,
+        "high_dac": 38.04452979959922,
+        "high_resolving_power": 1931.4540466014605,
+        "high_signal": 1.5597025735198762e-05,
+        "low_dac": 37.99200875751505,
+        "low_resolving_power": 1857.7643905545426,
+        "low_signal": 1.597865374658411e-05,
+        "points": "QhfRCAAAAABCF9YxAAAAAEIX21syiXBfQhfghDMJcF9CF+WtMolwX0IX6tYAAAAAQhfv/zXdMNlCF/UpNxw6vEIX+lI33+ALQhf/ezh4gQ5CGASkOJchEUIYCc44qQOAQhgO9zikyStCGBQgOKni10IYGUk4qAHNQhgecjiljr1CGCOcOIanaEIYKMU4JBTIQhgt7jdx3EBCGDMXNpzELUIYOEA1uK8AQhg9ajTWv5VCGEKTNF9Wm0IYR7wzziiPQhhM5TNOKI9CGFIOMolwXw==",
+        "resolution": 592.7772269091216
+    },
+    "fmt": ">ff",
+    "interpolation": "cubic",
+    "reference_detector": "H4",
+    "reference_isotope": "Ar40"
+}
